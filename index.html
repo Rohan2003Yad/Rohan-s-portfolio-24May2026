@@ -708,16 +708,8 @@ footer a:hover { color: var(--accent); }
       <div class="col-lg-7">
         <div class="badge-status"><i class="fa-solid fa-circle" style="font-size:0.5rem"></i>Available for Opportunities</div>
         <h1>Hello, I'm<br><span class="name-accent">Rohan Yadav</span><br><span class="role-accent">Software Test Engineer</span></h1>
-        <p class="hero-desc">Software Test Engineer with 1+ year of experience in Manual Testing, Mobile & Web Testing, Game QA, AI Evaluation, and Prompt Engineering. Passionate about quality engineering with a special interest in gaming — ensuring bug-free, high-performance experiences across every platform.</p>
-        <div class="hero-tags">
-          <span class="htag">Manual Testing</span>
-          <span class="htag">Game QA</span>
-          <span class="htag">Mobile Testing</span>
-          <span class="htag">AI Evaluation</span>
-          <span class="htag">Jira</span>
-          <span class="htag">Charles Proxy</span>
-          <span class="htag">Prompt Engineering</span>
-        </div>
+        <p class="hero-desc">I have 1.6 years of QA experience testing enterprise travel platforms, CRM websites, APIs, SaaS, web, mobile and games. I check the whole journey, from the screen to the API to the database, so releases ship with confidence.</p>
+        <div class="hero-tags"><span class="htag">E2E Testing</span><span class="htag">API Testing</span><span class="htag">CRM Testing</span><span class="htag">Postman</span><span class="htag">SQL / MySQL</span><span class="htag">Jira</span><span class="htag">Game QA</span></div>
         <div class="hero-btns">
           <a href="Rohan_Yadav_Resume.pdf" download="Rohan_Yadav_Resume.pdf" class="btn-primary-c"><i class="fa-solid fa-download"></i>Download Resume</a>
           <a href="#contact" class="btn-ghost"><i class="fa-solid fa-envelope"></i>Get In Touch</a>
@@ -748,17 +740,17 @@ footer a:hover { color: var(--accent); }
     <div class="row g-4">
       <div class="col-lg-8">
         <div class="about-card">
-          <p>BCA Graduate (2023, SGPA 8.59) from Savitribai Phule Pune University with hands-on experience in Software Testing, Game QA, and AI Evaluation. I have worked on real-world game releases like <strong style="color:var(--accent)">Dream Cricket 25</strong> at Testers Hub, leading end-to-end testing across the full development lifecycle.</p>
-          <p class="mt-3">My expertise spans Manual Testing, Smoke Testing, Regression Testing, Sanity Testing, Performance Testing, VPN Testing, and Cross-Platform Testing on iOS, Android, and PC. I use tools like Jira, Trello, Google Sheets, Excel, and Charles Proxy to ensure software quality and deliver stable releases.</p>
-          <p class="mt-3">Beyond core QA, I'm deeply interested in gaming — bringing a gamer's eye to quality assurance to catch the edge cases that only a passionate player would notice. I also work in AI evaluation, having designed training prompts and reviewed Python code at Outlier AI.</p>
-        </div>
+<p>I’m a Software Test Engineer at Testers Hub in Pune. My client work includes <strong style="color:var(--accent)">Go Global Travel</strong>, where I validate inventory, pricing and booking flows on a large enterprise travel system.</p>
+<p class="mt-3">I test REST APIs in Postman, verify backend data with SQL, run end-to-end CRM website testing, and manage defects in Jira, ClickUp and Trello, with clear release readiness reports.</p>
+<p class="mt-3">I also bring a gamer’s eye to game QA (including Dream Cricket 25), plus AI model evaluation, Python code review and prompt engineering from Outlier AI.</p>
+</div>
       </div>
       <div class="col-lg-4">
         <div class="row g-3 h-100">
-          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">1+</div><div class="l">Years of Experience</div></div></div>
-          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">10+</div><div class="l">Projects Tested</div></div></div>
-          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">3+</div><div class="l">Game Titles Tested</div></div></div>
-          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">100+</div><div class="l">Test Cases Written</div></div></div>
+          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">1.6</div><div class="l">Years of Experience</div></div></div>
+          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">15+</div><div class="l">Projects Tested</div></div></div>
+          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">5+</div><div class="l">Game Titles Tested</div></div></div>
+          <div class="col-6 col-lg-12"><div class="stat-box"><div class="n">10K+</div><div class="l">Test Cases</div></div></div>
         </div>
       </div>
     </div>
@@ -803,27 +795,35 @@ footer a:hover { color: var(--accent); }
     <h2 class="sec-title" style="margin-bottom:40px;">Featured <span>Projects</span></h2>
 
     <!-- Project Cards Grid -->
-    <div class="fp-grid">
+    <div class="fp-filters"><button type="button" class="htag" data-f="all" aria-pressed="true">All</button><button type="button" class="htag" data-f="work" aria-pressed="false">Travel, CRM & API</button><button type="button" class="htag" data-f="app" aria-pressed="false">Apps</button><button type="button" class="htag" data-f="game" aria-pressed="false">Games</button></div>
+<div class="fp-grid">
+<div class="fp-card" data-g="work" tabindex="0" role="button" onclick="openProject(4)">
+<div class="fp-card-tag">Enterprise Travel</div><h3>Go Global Travel</h3><span class="fp-tap-hint">Tap to view details</span></div>
+<div class="fp-card" data-g="work" tabindex="0" role="button" onclick="openProject(5)">
+<div class="fp-card-tag">Web & CRM</div><h3>CRM Website Testing</h3><span class="fp-tap-hint">Tap to view details</span></div>
+<div class="fp-card" data-g="work" tabindex="0" role="button" onclick="openProject(6)">
+<div class="fp-card-tag">API & Backend</div><h3>API Testing</h3><span class="fp-tap-hint">Tap to view details</span></div>
 
-      <div class="fp-card" onclick="openProject(0)">
+
+      <div class="fp-card" data-g="game" tabindex="0" role="button" onclick="openProject(0)">
         <div class="fp-card-tag">Mobile Game</div>
         <h3>Dream Cricket</h3>
         <span class="fp-tap-hint">Tap to view details</span>
       </div>
 
-      <div class="fp-card" onclick="openProject(1)">
+      <div class="fp-card" data-g="app" tabindex="0" role="button" onclick="openProject(1)">
         <div class="fp-card-tag">Application</div>
         <h3>Nudge</h3>
         <span class="fp-tap-hint">Tap to view details</span>
       </div>
 
-      <div class="fp-card" onclick="openProject(2)">
+      <div class="fp-card" data-g="app" tabindex="0" role="button" onclick="openProject(2)">
         <div class="fp-card-tag">Application</div>
         <h3>Rush VPN</h3>
         <span class="fp-tap-hint">Tap to view details</span>
       </div>
 
-      <div class="fp-card" onclick="openProject(3)">
+      <div class="fp-card" data-g="game" tabindex="0" role="button" onclick="openProject(3)">
         <div class="fp-card-tag">Mobile Game</div>
         <h3>Gin Rummy Masters</h3>
         <span class="fp-tap-hint">Tap to view details</span>
@@ -1062,7 +1062,10 @@ var FP_PROJECTS = [
       "Performed reconnection and desync testing during network drops.",
       "Validated animations, assets, avatars, and responsive UI rendering."
     ]
-  }
+  },
+  {"title": "Go Global Travel", "tag": "Enterprise Travel", "bullets": ["Functional, regression and workflow testing of an enterprise travel booking system.", "Validated inventory, pricing and booking flows.", "Checked system stability under complex user scenarios."]},
+  {"title": "CRM Website Testing", "tag": "Web & CRM", "bullets": ["Full-cycle end-to-end testing of customer portals and internal CRM websites.", "Validated lead management and user permissions.", "Verified database sync and third-party integrations from UI to backend."]},
+  {"title": "API Testing", "tag": "API & Backend", "bullets": ["Validated RESTful APIs with Postman.", "Verified payloads, status codes, authentication and error handling.", "Checked backend data integrity with SQL / MySQL queries."]}
 ];
 
 function openProject(idx) {
@@ -1115,21 +1118,21 @@ window.addEventListener("load", function() {
           <h3><i class="fa-solid fa-briefcase me-2" style="color:var(--accent);font-size:.8rem"></i>Software Test Engineer — Testers Hub</h3>
           <div class="exp-period">Jul 2025 – Present <span class="exp-badge">Full-time</span></div>
           <ul>
-            <li>Executed manual testing for web & mobile apps, including cross-browser and cross-platform validation</li>
-            <li>Led end-to-end QA for <strong style="color:var(--accent)">Dream Cricket 25</strong> game release — Smoke, Regression, Sanity, Performance & E2E Gameplay Testing</li>
-            <li>Used Charles Proxy to throttle network conditions and analyze game behavior under varying bandwidth</li>
-            <li>Tested on multiple devices across Android, iOS, and PC with different OS versions</li>
-            <li>Logged, tracked, and retested defects in Jira to ensure timely resolution and build quality</li>
-            <li>Validated game UI/UX, functionality, and real-world performance scenarios</li>
-            <li>Maintained detailed test cases and reports via Google Sheets &amp; Excel</li>
-          </ul>
+<li>Tested Go Global Travel’s enterprise booking system: functional, regression and workflow validation</li>
+<li>Validated REST APIs in Postman and backend data with SQL / MySQL</li>
+<li>Ran end-to-end testing on customer portals and CRM websites</li>
+<li>Tested web, mobile and SaaS apps across browsers and devices</li>
+<li>Led end-to-end QA for the Dream Cricket 25 release and tested games across genres and platforms</li>
+<li>Managed the defect lifecycle in Jira and sprints in ClickUp and Trello</li>
+<li>Wrote test plans, test cases and release readiness reports</li>
+</ul>
         </div>
       </div>
 
       <div class="exp-item">
         <div class="exp-card">
-          <h3><i class="fa-solid fa-robot me-2" style="color:var(--accent2);font-size:.8rem"></i>AI Tutor &amp; Prompt Engineer — Outlier AI</h3>
-          <div class="exp-period">Oct 2024 – Apr 2025 <span class="exp-badge" style="color:var(--accent2);border-color:rgba(129,140,248,0.2);background:rgba(129,140,248,0.1)">Freelance Remote</span></div>
+          <h3><i class="fa-solid fa-robot me-2" style="color:var(--accent2);font-size:.8rem"></i>RLHF Expert — Outlier AI</h3>
+          <div class="exp-period">Oct 2024 – May 2025 <span class="exp-badge" style="color:var(--accent2);border-color:rgba(129,140,248,0.2);background:rgba(129,140,248,0.1)">Freelance Remote</span></div>
           <ul>
             <li>Generated high-quality prompts used for AI model training and evaluation</li>
             <li>Reviewed Python code generated by AI models for accuracy, structure, and bugs</li>
@@ -1392,12 +1395,14 @@ const ICONS = ["🧪","📱","🐛","🔁","🤖","🧠","🌐","⚗️","🗄�
 // ===== DEFAULT DATA =====
 const DEF_SKILLS = {
   testing: [
+    {name:"CRM Testing",icon:"✅"},{name:"Backend Testing",icon:"✅"},{name:"SaaS Testing",icon:"✅"},{name:"Game Testing",icon:"✅"},
     {name:"Manual Testing",icon:"🧪"},{name:"Smoke Testing",icon:"💨"},{name:"Sanity Testing",icon:"✅"},
     {name:"Regression Testing",icon:"🔁"},{name:"Ad Hoc Testing",icon:"🎲"},{name:"Compatibility Testing",icon:"🔗"},
     {name:"End-to-End Testing",icon:"➡️"},{name:"Performance Testing",icon:"⚡"},{name:"Gameplay Testing",icon:"🎮"},
     {name:"UI/UX Testing",icon:"🎨"},{name:"API Testing",icon:"🔌"},{name:"VPN Testing",icon:"🛡️"},
   ],
   tools: [
+    {name:"ClickUp",icon:"✅"},{name:"Browser DevTools",icon:"✅"},
     {name:"Jira",icon:"📋"},{name:"Trello",icon:"📌"},{name:"Google Sheets",icon:"📊"},
     {name:"Excel",icon:"📈"},{name:"Charles Proxy",icon:"🔍"},{name:"Postman",icon:"📮"},
   ],
@@ -1406,6 +1411,7 @@ const DEF_SKILLS = {
     {name:"Cross-Platform",icon:"🌍"},{name:"Cross-Browser",icon:"🌐"},{name:"Web Testing",icon:"💻"},
   ],
   other: [
+    {name:"Test Planning",icon:"✅"},{name:"Release Readiness",icon:"✅"},{name:"Root Cause Analysis",icon:"✅"},{name:"Data Analysis",icon:"✅"},{name:"Agile / Scrum / Kanban",icon:"✅"},
     {name:"Prompt Engineering",icon:"🤖"},{name:"AI Evaluation",icon:"🧠"},{name:"Python Code Review",icon:"🐍"},
     {name:"SQL / MySQL",icon:"🗄️"},{name:"Bug Tracking",icon:"🐛"},{name:"Test Documentation",icon:"📝"},
   ]
@@ -1466,13 +1472,13 @@ const DEF_PROJECTS = [
 ];
 
 // ===== STATE =====
-let skills = JSON.parse(localStorage.getItem('ry_sk') || 'null') || JSON.parse(JSON.stringify(DEF_SKILLS));
+let skills = JSON.parse(localStorage.getItem('ry_sk_v2') || 'null') || JSON.parse(JSON.stringify(DEF_SKILLS));
 let certs = JSON.parse(localStorage.getItem('ry_ct2') || 'null') || JSON.parse(JSON.stringify(DEF_CERTS));
 let projects = JSON.parse(localStorage.getItem('ry_pj') || 'null') || JSON.parse(JSON.stringify(DEF_PROJECTS));
 let ctImgData = '';
 
 function save() {
-  localStorage.setItem('ry_sk', JSON.stringify(skills));
+  localStorage.setItem('ry_sk_v2', JSON.stringify(skills));
   localStorage.setItem('ry_ct2', JSON.stringify(certs));
   localStorage.setItem('ry_pj', JSON.stringify(projects));
 }
@@ -1775,6 +1781,19 @@ window.onload = function() {
   buildIcons();
 };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAdmin(); });
+</script>
+<style>
+.fp-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.fp-filters button{cursor:pointer}
+.fp-filters button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.fp-card:focus-visible,.fp-filters button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+<script>
+document.querySelectorAll('.fp-filters button').forEach(function(b){b.onclick=function(){
+ document.querySelectorAll('.fp-filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ document.querySelectorAll('.fp-card').forEach(function(c){c.style.display=(b.dataset.f==='all'||c.dataset.g===b.dataset.f)?'':'none'});
+}});
+document.querySelectorAll('.fp-card').forEach(function(c){c.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click()}}});
 </script>
 </body>
 </html>
