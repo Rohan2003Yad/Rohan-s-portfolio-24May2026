@@ -706,7 +706,7 @@ footer a:hover { color: var(--accent); }
   <div class="container hero-content">
     <div class="row align-items-center g-5">
       <div class="col-lg-7">
-        <div class="badge-status"><i class="fa-solid fa-circle" style="font-size:0.5rem"></i>Available for Opportunities</div>
+        <a href="#contact" class="badge-status"><i class="fa-solid fa-circle" style="font-size:0.5rem"></i>Available for Opportunities</a>
         <h1>Hello, I'm<br><span class="name-accent">Rohan Yadav</span><br><span class="role-accent">Software Test Engineer</span></h1>
         <p class="hero-desc">I have 1.6 years of QA experience testing enterprise travel platforms, CRM websites, APIs, SaaS, web, mobile and games. I check the whole journey, from the screen to the API to the database, so releases ship with confidence.</p>
         <div class="hero-tags"><span class="htag">E2E Testing</span><span class="htag">API Testing</span><span class="htag">CRM Testing</span><span class="htag">Postman</span><span class="htag">SQL / MySQL</span><span class="htag">Jira</span><span class="htag">Game QA</span></div>
@@ -756,6 +756,8 @@ footer a:hover { color: var(--accent); }
     </div>
   </div>
 </section>
+
+<section class="sec" id="process"><div class="container"><h2 class="sec-title">How I <span>Test</span></h2><ol class="flow"><li><h3>Understand</h3><p>I study requirements and user flows to find the risky areas.</p></li><li><h3>Plan</h3><p>I write test cases covering normal, edge and failure scenarios.</p></li><li><h3>Test</h3><p>I run functional, API, database and cross-platform checks.</p></li><li><h3>Report</h3><p>I log clear, reproducible defects in Jira and verify fixes.</p></li><li><h3>Release</h3><p>I share coverage, pass/fail results and release readiness.</p></li></ol></div></section>
 
 <!-- SKILLS -->
 <section class="sec" id="skills">
@@ -1226,7 +1228,11 @@ window.addEventListener("load", function() {
     <div class="row g-4">
       <div class="col-lg-7">
         <div class="contact-card">
-          <a href="mailto:rohan9146yadav@gmail.com" class="contact-item">
+          <a href="tel:+917972099965" class="contact-item">
+<div class="c-icon green"><i class="fa-solid fa-phone"></i></div>
+<div class="contact-info"><strong>Phone</strong><span>+91 7972099965</span></div>
+<i class="fa-solid fa-arrow-right ms-auto" style="color:var(--muted)"></i></a>
+<a href="mailto:rohan9146yadav@gmail.com" class="contact-item">
             <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
             <div class="contact-info"><strong>Email</strong><span>rohan9146yadav@gmail.com</span></div>
             <i class="fa-solid fa-arrow-right ms-auto" style="color:var(--muted)"></i>
@@ -1236,17 +1242,7 @@ window.addEventListener("load", function() {
             <div class="contact-info"><strong>LinkedIn</strong><span>linkedin.com/in/rohan-yadav-778218340</span></div>
             <i class="fa-solid fa-arrow-right ms-auto" style="color:var(--muted)"></i>
           </a>
-          <a href="https://github.com/Rohan2003Yad" target="_blank" class="contact-item">
-            <div class="c-icon"><i class="fa-brands fa-github"></i></div>
-            <div class="contact-info"><strong>GitHub</strong><span>github.com/Rohan2003Yad</span></div>
-            <i class="fa-solid fa-arrow-right ms-auto" style="color:var(--muted)"></i>
-          </a>
-          <a href="Rohan_Yadav_Resume.pdf" download="Rohan_Yadav_Resume.pdf" class="contact-item">
-            <div class="c-icon green"><i class="fa-solid fa-file-arrow-down"></i></div>
-            <div class="contact-info"><strong>Download Resume</strong><span>Rohan_Yadav_Resume.pdf</span></div>
-            <i class="fa-solid fa-download ms-auto" style="color:var(--accent3)"></i>
-          </a>
-        </div>
+          </div>
       </div>
       <div class="col-lg-5">
         <div class="about-card d-flex flex-column align-items-center justify-content-center text-center h-100">
@@ -1269,7 +1265,7 @@ window.addEventListener("load", function() {
         <p>Software Test Engineer, Game QA Specialist & AI Evaluator delivering quality-first experiences.</p>
       </div>
       <div class="col-md-4">
-        <h6 style="color:white;margin-bottom:10px;font-weight:600">Quick Links</h6>
+        <h6>Quick Links</h6>
         <div><a href="#about">About</a></div>
         <div><a href="#skills">Skills</a></div>
         <div><a href="#projects">Projects</a></div>
@@ -1277,7 +1273,7 @@ window.addEventListener("load", function() {
         <div><a href="#contact">Contact</a></div>
       </div>
       <div class="col-md-4">
-        <h6 style="color:white;margin-bottom:10px;font-weight:600">Connect</h6>
+        <h6>Connect</h6>
         <div><a href="https://www.linkedin.com/in/rohan-yadav-778218340" target="_blank"><i class="fa-brands fa-linkedin me-2"></i>LinkedIn</a></div>
         <div><a href="https://github.com/Rohan2003Yad" target="_blank"><i class="fa-brands fa-github me-2"></i>GitHub</a></div>
         <div><a href="mailto:rohan9146yadav@gmail.com"><i class="fa-solid fa-envelope me-2"></i>Email</a></div>
@@ -1794,6 +1790,137 @@ document.querySelectorAll('.fp-filters button').forEach(function(b){b.onclick=fu
  document.querySelectorAll('.fp-card').forEach(function(c){c.style.display=(b.dataset.f==='all'||c.dataset.g===b.dataset.f)?'':'none'});
 }});
 document.querySelectorAll('.fp-card').forEach(function(c){c.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click()}}});
+</script>
+<style>
+.admin-btn,.sec-add-btn,button[onclick="openAdmin()"]{display:none!important}
+.sec-label{display:none}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;padding:0;list-style:none;counter-reset:s}
+.flow li{counter-increment:s;background:var(--card);border-top:3px solid var(--accent);border-radius:8px;padding:20px}
+.flow li::before{content:counter(s);color:var(--accent);font-weight:800;font-size:1.6rem}
+.flow h3{font-size:1.1rem;margin:4px 0 8px}.flow p{color:var(--muted);font-size:.9rem}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:2000}
+.nav-links a.on{color:var(--accent)}
+section{scroll-margin-top:70px}
+.fp-card{transition:transform .2s,border-color .2s}.fp-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+</style>
+<div id="bar"></div>
+<script>
+addEventListener('scroll',function(){
+ var h=document.documentElement;
+ document.getElementById('bar').style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';
+ var id='';document.querySelectorAll('section[id]').forEach(function(x){if(x.getBoundingClientRect().top<150)id=x.id});
+ document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.toggle('on',a.hash==='#'+id)});
+},{passive:true});
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--bg2:#fff;--bg3:#e8eef8;--card:#fff;--card2:#eef2fa;--accent:#1f45d6;--accent2:#5b32c4;--accent3:#087a55;--txt:#111b36;--muted:#4c5875;--border:#d5ddee}
+body{font-family:Figtree,sans-serif}
+h1,h2,h3,h4,.stat-box .n{font-family:'Bricolage Grotesque',Figtree,sans-serif}
+.topbar{background:#fff;border-bottom:1px solid var(--border)}
+.nav-logo,.nav-links a{color:var(--txt)}.nav-links a.on{color:var(--accent)}
+.hero{background:var(--accent)}.hero-bg,.hero-grid{display:none}
+.hero h1,.hero h1 span{color:#fff!important;background:none!important;-webkit-text-fill-color:#fff!important}
+.hero-desc,.hero .htag,.hero .badge-status{color:#fff}
+.hero .htag,.hero .badge-status{background:transparent;border-color:#ffffff66}
+.hero .btn-primary-c{background:#c9f66f;color:#111b36}
+.hero .btn-ghost{color:#fff;border-color:#fff}
+.hero .profile-card{color:var(--txt);border-radius:200px 200px 20px 20px;box-shadow:12px 12px 0 #c9f66f}
+.hero .profile-card .btn-ghost{display:none}
+@media(min-width:992px){.hero .row>.col-lg-5{order:-1}}
+.sec{padding-top:72px;padding-bottom:72px}
+.sec-title{text-align:center;justify-content:center}.sec-title span{color:var(--accent)!important;background:none;-webkit-text-fill-color:currentColor}
+.htag,.plink,.skill-pill{background:var(--card2);color:var(--txt)}
+.projects-section{background:var(--bg)}
+.fp-filters{justify-content:center}.fp-filters button[aria-pressed="true"]{color:#fff}
+.fp-card{background:#111b36}.fp-card:nth-child(3n+2){background:var(--accent)}.fp-card:nth-child(3n){background:#075e43}
+.fp-card h3,.fp-card .fp-card-tag,.fp-card .fp-tap-hint{color:#fff!important}
+.proj-modal{background:#fff}.proj-modal-title,.proj-modal-list li{color:var(--txt)!important}
+.stat-box{background:#c9f66f;border:0}.stat-box .n,.stat-box .l{color:#111b36;background:none;-webkit-text-fill-color:#111b36}
+</style>
+<style>
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c1122;--bg2:#121a30;--bg3:#19233d;--card:#18213a;--card2:#222d4b;--accent:#8ea6ff;--accent2:#c0a8ff;--accent3:#5fd6a8;--txt:#eef2ff;--muted:#aeb9d6;--border:#2e3a5c}
+[data-theme="dark"] .topbar,[data-theme="dark"] .proj-modal{background:var(--bg2)}
+[data-theme="dark"] .hero{background:#17235c}
+[data-theme="dark"] .fp-card:nth-child(3n+2){background:#1f3a9e}
+[data-theme="dark"] .fp-filters button[aria-pressed="true"]{color:#0c1122}
+#themeBtn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;padding:10px 16px;border-radius:30px;border:2px solid #c9f66f;background:#111b36;color:#fff;font-weight:700;cursor:pointer}
+</style>
+<button id="themeBtn" type="button"></button>
+<script>
+(function(){
+ var b=document.getElementById('themeBtn'),t;
+ try{t=localStorage.getItem('ry_theme')}catch(e){}
+ function set(v){t=v;document.documentElement.dataset.theme=v;b.textContent=v==='dark'?'☀️':'🌙';b.setAttribute('aria-label',v==='dark'?'Switch to light mode':'Switch to dark mode')}
+ set(t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+ b.onclick=function(){set(t==='dark'?'light':'dark');try{localStorage.setItem('ry_theme',t)}catch(e){}};
+})();
+</script>
+<style>
+#themeBtn{top:calc(10px + env(safe-area-inset-top,0px));right:10px;bottom:auto;z-index:1500;width:34px;height:34px;padding:0;font-size:15px;line-height:1;border-width:1px}
+.topbar .container{padding-right:54px}
+</style>
+<style>
+#process{padding:28px 0;overflow:hidden}
+#process .sec-title{font-size:1.4rem;margin-bottom:14px}
+#process .flow{display:flex;width:max-content;gap:0;margin:0;animation:flow 22s linear infinite}
+#process .flow li{display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;white-space:nowrap}
+#process .flow li::before{content:attr(data-n);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--bg);font-size:.9rem}
+#process .flow li::after{content:"→";color:var(--accent);margin:0 14px;font-size:1.2rem}
+#process .flow h3{font-size:1rem;margin:0}
+#process .flow p{display:none}
+@keyframes flow{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#process .flow{animation:none;flex-wrap:wrap;width:auto;justify-content:center;row-gap:12px}#process .flow li[aria-hidden]{display:none}}
+</style>
+<script>
+(function(){
+ var f=document.querySelector('#process .flow'),items=[].slice.call(f.children);
+ items.forEach(function(x,n){x.dataset.n=n+1});
+ for(var r=1;r<4;r++)items.forEach(function(x){var c=x.cloneNode(true);c.setAttribute('aria-hidden','true');f.appendChild(c)});
+})();
+</script>
+<style>
+.skill-category{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px}
+.skill-cat-title{margin-bottom:12px}
+.skill-pills{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;align-items:stretch}
+.skill-pills .skill-pill{display:flex;align-items:center;justify-content:flex-start;gap:8px;width:100%;min-height:46px;margin:0;padding:8px 12px;border-radius:10px;font-size:.85rem;line-height:1.25;text-align:left}
+</style>
+<style>
+a.badge-status{text-decoration:none;cursor:pointer}a.badge-status:hover,a.badge-status:focus-visible{background:#c9f66f;color:#111b36}
+footer{text-align:center;padding:36px 0 20px;margin-top:0}
+footer h6{color:var(--txt);font-weight:700;margin-bottom:12px}
+footer .col-md-4>div:not(.footer-logo){display:inline-block;margin:4px}
+footer .col-md-4>div:not(.footer-logo) a{display:block;padding:4px 14px;border:1px solid var(--border);border-radius:20px}
+</style>
+<style>
+.bugzone{position:relative;height:72px;overflow:hidden;background:var(--bg);color:var(--txt)}
+.bugzone>*{position:absolute;top:50%;animation:6s ease-in-out infinite;animation-delay:inherit}
+.bz-bug{width:44px;height:36px;margin-top:-18px;animation-name:bzwalk!important}
+.bz-bug .leg{stroke:currentColor;stroke-width:2.5;fill:none;stroke-linecap:round;animation:bzleg .22s linear infinite alternate;transform-box:fill-box;transform-origin:center}
+.bz-bug .leg.b{animation-direction:alternate-reverse}
+.bz-glass{width:56px;height:56px;margin-top:-30px;animation-name:bzglass!important}
+.bz-tag{left:calc(50% + 38px);margin-top:-15px;padding:3px 12px;border:2px solid #e5484d;border-radius:6px;color:#e5484d;font-weight:700;font-size:.85rem;line-height:20px;white-space:nowrap;animation-name:bztag!important}
+.bugzone.rev{transform:scaleX(-1)}.bz-tag b{display:inline-block}.bugzone.rev .bz-tag b{transform:scaleX(-1)}
+@keyframes bzleg{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+@keyframes bzwalk{0%{left:-50px}40%,85%{left:calc(50% - 22px);opacity:1}100%{left:calc(100% + 10px)}}
+@keyframes bzglass{0%,15%{left:100%;opacity:0}30%{left:65%;opacity:1}40%{left:35%}50%,82%{left:calc(50% - 23px);opacity:1}92%,100%{left:calc(50% - 23px);opacity:0}}
+@keyframes bztag{0%,52%{opacity:0;transform:translateX(-12px)}58%,82%{opacity:1;transform:none}90%,100%{opacity:0}}
+.bz-bug:has(~ .bz-tag) .leg{animation-duration:.22s}
+@media(prefers-reduced-motion:reduce){.bugzone{display:none}}
+</style>
+<script>
+(function(){
+var bug='<svg class="bz-bug" viewBox="0 0 44 36"><path class="leg" d="M14 11L9 3"/><path class="leg b" d="M22 10V2"/><path class="leg" d="M29 11l5-8"/><path class="leg b" d="M14 25l-5 8"/><path class="leg" d="M22 26v8"/><path class="leg b" d="M29 25l5 8"/><ellipse cx="20" cy="18" rx="14" ry="10" fill="#e5484d"/><path d="M6 18h28" stroke="#111" stroke-width="1.5"/><circle cx="35" cy="18" r="6" fill="#222"/><circle cx="14" cy="13" r="2" fill="#111"/><circle cx="23" cy="23" r="2" fill="#111"/><path d="M38 14l5-5M38 22l5 5" stroke="currentColor" stroke-width="1.5"/></svg>';
+var glass='<svg class="bz-glass" viewBox="0 0 56 56" fill="none"><circle cx="23" cy="26" r="20" stroke="currentColor" stroke-width="4" fill="#8ea6ff22"/><path d="M37 40l15 14" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>';
+['process','skills'].forEach(function(id,n){
+ var x=document.getElementById(id);if(!x)return;
+ var z=document.createElement('div');z.className='bugzone';z.setAttribute('aria-hidden','true');
+ if(n%2)z.classList.add('rev');
+ z.addEventListener('animationiteration',function(e){if(e.animationName==='bzwalk')z.classList.toggle('rev')});
+ z.innerHTML=bug+glass+'<span class="bz-tag"><b>Bug found</b></span>';
+ x.parentNode.insertBefore(z,x);
+});
+})();
 </script>
 </body>
 </html>
